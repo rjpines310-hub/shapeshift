@@ -3,12 +3,29 @@
   "installCommand": "npm install --include=dev",
   "buildCommand": "npm run vercel-build",
   "outputDirectory": "client/dist",
+  "regions": [
+    "sin1"
+  ],
   "functions": {
-    "api/index.js": { "maxDuration": 30, "includeFiles": "server/prisma/schema.prisma" }
+    "api/index.js": {
+      "maxDuration": 30,
+      "includeFiles": "server/prisma/schema.prisma"
+    }
   },
   "rewrites": [
-    { "source": "/api/(.*)", "destination": "/api" },
-    { "source": "/(.*)", "destination": "/index.html" }
+    {
+      "source": "/api/(.*)",
+      "destination": "/api"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
   ],
-  "crons": [{ "path": "/api/cron/maintenance", "schedule": "0 16 * * *" }]
+  "crons": [
+    {
+      "path": "/api/cron/maintenance",
+      "schedule": "0 16 * * *"
+    }
+  ]
 }
