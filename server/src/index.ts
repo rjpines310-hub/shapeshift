@@ -1,3 +1,4 @@
+import './lib/timezone'; // must stay first
 import express from 'express';
 import cors from 'cors';
 import helmet from 'helmet';
