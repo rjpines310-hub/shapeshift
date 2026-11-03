@@ -1,0 +1,24 @@
+# Dependencies and build output
+node_modules/
+dist/
+dist-ssr/
+*.tsbuildinfo
+
+# Secrets: copy server/.env.example to server/.env locally; set real values in Vercel
+.env
+.env.*
+!.env.example
+
+# Files uploaded through the site in local development
+server/uploads/
+
+# Vercel
+.vercel/
+
+# Logs and OS/editor files
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json

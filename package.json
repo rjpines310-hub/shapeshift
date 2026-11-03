@@ -1,0 +1,9 @@
+{
+  "name": "gym-website",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": ["client", "server", "shared"],
+  "scripts": {
+    "vercel-build": "prisma generate --schema server/prisma/schema.prisma && prisma migrate deploy --schema server/prisma/schema.prisma && npm run build -w server && npm run build -w client"
+  }
+}
